@@ -43,6 +43,14 @@
 * * [openclaw-cn](https://github.com/jiulingyun/openclaw-cn): OpenClaw 的中文社区分支，针对中国网络环境与各类国内通信平台做了深度优化的个人智能体框架。
 * * [openclaw-china](https://github.com/BytePioneer-AI/openclaw-china): 针对国内优化的 OpenClaw 框架定制分支。
 * * [browser-use/browser-harness](https://github.com/browser-use/browser-harness): 基于浏览器的AI自动化框架，属于构建自主智能体（Agent）的框架工具。
+* * [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop): 为 AI 智能体提供操作桌面界面的命令行工具。 ([github.com](https://github.com/vercel-labs/agent-desktop))
+* * [MobileAgent](https://github.com/X-PLUG/MobileAgent): 围绕图形界面理解与操作开发的智能体系列。 ([github.com](https://github.com/X-PLUG/MobileAgent))
+* * [Microsoft Agent Framework](https://github.com/microsoft/agent-framework): 微软用于构建和编排 AI 智能体的开源开发套件。 ([learn.microsoft.com](https://learn.microsoft.com/agent-framework/support/faq?utm_source=openai))
+* * [penguin-harness](https://github.com/Prism-Shadow/penguin-harness): 面向智能体递归自我改进研究的运行与评估框架。 ([github.com](https://github.com/Prism-Shadow/penguin-harness))
+* * [Apache Maka](https://github.com/apache/maka): 智能体工作空间，重点是完整记录智能体执行过的操作。 ([github.com](https://github.com/apache/maka))
+* * [livekit/agents](https://github.com/livekit/agents): 构建实时语音交互智能体的开发框架。 ([github.com](https://github.com/livekit/agents))
+* * [PhysiClaw](https://github.com/physiclaw/PhysiClaw): 探索由智能体在物理层面操作手机，而不只是调用软件接口。 ([github.com](https://github.com/physiclaw/PhysiClaw))
+* * [pi-shadow-mind](https://github.com/liuzhengdongfortest/pi-shadow-mind): 为 Pi 智能体提供并行认知运行时，属于运行层扩展。 ([github.com](https://github.com/liu-zhengdong/pi-shadow-mind))
 * [信息检索与研究智能体](dir)
 * * [deep-research-web-ui](https://github.com/AnotiaWang/deep-research-web-ui)
 * * [gpt-researcher](https://github.com/assafelovic/gpt-researcher)
@@ -70,6 +78,7 @@
 * * [one-small-step](https://github.com/karminski/one-small-step)
 * * [autoresearch](https://github.com/karpathy/autoresearch): Andrej Karpathy 提出的自动化研究项目，旨在用 Agent 进行信息检索和学术探索。
 * * [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis): 自动化进行股票信息搜集与分析的项目，属于研究与信息处理的 Agent。
+* * [last30days-skill](https://github.com/mvanhorn/last30days-skill): 跨社交平台与网页检索近期讨论，并综合来源生成研究摘要。 ([github.com](https://github.com/mvanhorn/last30days-skill))
 * [行业应用智能体](dir)
 * * [AITradeGame](https://github.com/chadyi/AITradeGame)
 * * [ValueCell](https://github.com/ValueCell-ai/valuecell)
@@ -91,3 +100,8 @@
 * * [opensre](https://github.com/Tracer-Cloud/opensre): 用于开发 AI SRE (站点可靠性工程) 智能体的开源套件，属于 IT 运维垂直行业应用。
 * * [inkos](https://github.com/Narcooo/inkos): 自主撰写、审校、修改长篇小说的多智能体写作系统，属于文学内容创作垂直行业 Agent。
 * * [undefined](https://github.com/can4hou6joeng4/boss-agent-cli): 这是一个专门针对“BOSS 直聘”开发的命令行智能体工具，支持职位搜索、简历优化以及自动化求职流，属于特定垂直领域（招聘）的行业应用 Agent。
+* * [nihaisha-nishi-tcm](https://github.com/JuneYaooo/nihaisha-nishi-tcm): 面向中医课程学习的智能体技能，用于检索倪海厦课程资料和整理学习笔记。 ([github.com](https://github.com/JuneYaooo/nihaisha-nishi-tcm))
+* * [nihaixia](https://github.com/jangviktor-web/nihaixia): 基于倪海厦教学资料构建的中医领域智能体技能。 ([github.com](https://github.com/jangviktor-web/nihaixia))
+* * [patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill): 聚焦专利实务，辅助梳理发明点和起草专利交底书。 ([github.com](https://github.com/handsomestWei/patent-disclosure-skill))
+* * [PentAGI](https://github.com/vxcontrol/pentagi): 面向网络安全渗透测试场景的智能体项目。 ([github.com](https://github.com/vxcontrol/pentagi))
+* * [DeepTutor](https://github.com/HKUDS/DeepTutor): 面向教育场景，提供个性化辅导的智能体系统。 ([github.com](https://github.com/HKUDS/DeepTutor))
